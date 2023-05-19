@@ -51,6 +51,7 @@ import { useRouter } from 'next/router';
   );
 };
 `
+
 3. Use the MyComponent component in your application.
 
 Explanation
