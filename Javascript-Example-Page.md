@@ -9,10 +9,12 @@ This code block demonstrates how to implement a loading indicator in a React com
 To use the loading indicator in your React component, follow these steps:
 
 1. Import the necessary dependencies:
+
 `import { useEffect, useState } from 'react';
 import { useRouter } from 'next/router';
 `
 2. Implement the loading indicator code:
+
 `const MyComponent = () => {
   const router = useRouter();
   const [loaded, setLoaded] = useState(false);
