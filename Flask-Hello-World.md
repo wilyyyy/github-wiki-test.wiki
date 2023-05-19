@@ -34,9 +34,9 @@ $ python app.py
 2. Open a web browser or use a tool like cURL or Postman to interact with the application.
 
 * Access the default route:
-* * URL: http://localhost:5000/
-* * Method: GET
-* * Response: "Hello, World!"
+ * URL: http://localhost:5000/
+ * Method: GET
+ * Response: "Hello, World!"
 
 * Send a POST request to the "/greet" route with a name parameter:
 ** URL: http://localhost:5000/greet
