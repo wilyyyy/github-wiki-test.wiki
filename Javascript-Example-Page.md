@@ -17,37 +17,32 @@ import { useRouter } from 'next/router';
 
 2. Implement the loading indicator code:
 
-``
+`
+
 const MyComponent = () => {
   const router = useRouter();
   const [loaded, setLoaded] = useState(false);
 
   useEffect(() => {
-    // Set 'loaded' state to true initially
     setLoaded(true);
 
-    // Function to set 'loaded' state to false
     const setLoadedToFalse = () => {
       setLoaded(false);
     };
 
-    // Function to set 'loaded' state to true
     const setLoadedToTrue = () => {
       setLoaded(true);
     };
 
-    // Attach event listeners for route change events
     router.events.on('routeChangeStart', setLoadedToFalse);
     router.events.on('routeChangeComplete', setLoadedToTrue);
 
-    // Clean up the event listeners on component unmount
     return () => {
       router.events.off('routeChangeStart', setLoadedToFalse);
       router.events.off('routeChangeComplete', setLoadedToTrue);
     };
   }, [router]);
 
-  // Render loading indicator based on 'loaded' state
   return (
     <div>
       {loaded ? <p>Loading...</p> : <p>Content loaded.</p>}
@@ -55,7 +50,8 @@ const MyComponent = () => {
     </div>
   );
 };
-``
+
+`
 
 3. Use the MyComponent component in your application.
 
