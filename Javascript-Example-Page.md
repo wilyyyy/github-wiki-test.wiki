@@ -54,7 +54,8 @@ const MyComponent = () => {
 3. Use the MyComponent component in your application.
 
 
-Explanation
+### Explanation
+
 The useEffect hook is used to handle the component's lifecycle events. In this case, it is used to set up event listeners for the routeChangeStart and routeChangeComplete events provided by Next.js's router object.
 
 When the component is mounted, the setLoaded state is initially set to true, assuming that the content is loaded. Then, two functions, setLoadedToFalse and setLoadedToTrue, are defined to update the loaded state accordingly.
