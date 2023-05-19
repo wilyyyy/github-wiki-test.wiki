@@ -39,17 +39,16 @@ $ python app.py
   * Response: "Hello, World!"
 
 * Send a POST request to the "/greet" route with a name parameter:
-** URL: http://localhost:5000/greet
-** Method: POST
-** Form Data: name=John
-** Response: "Hello, John!"
+  * URL: http://localhost:5000/greet
+  * Method: POST
+  * Form Data: name=John
+  * Response: "Hello, John!"
 
 * Send a POST request to the "/greet" route without a name parameter:
-
-URL: http://localhost:5000/greet
-Method: POST
-Form Data: (no name parameter)
-Response: "Please provide a name."
+  * URL: http://localhost:5000/greet
+  * Method: POST
+  * Form Data: (no name parameter)
+  * Response: "Please provide a name."
 
 ## Conclusion
 This Flask Hello World application demonstrates the basic structure and functionality of a Flask application. It provides a foundation for building more complex web applications using Flask's routing and request handling capabilities. Feel free to modify and expand upon this code to suit your specific application requirements.
